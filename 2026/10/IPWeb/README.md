@@ -4,14 +4,14 @@
 
 **Preserved Source**
 
-| Name | Archive | Example |
-| :---- | :---- | :---- |
-| imzhuli/APSolo | [imzhuli-APSolo.zip](imzhuli-APSolo.zip) | TBD |
-| imzhuli/CoreX | [imzhuli-CoreX.zip](imzhuli-CoreX.zip) | TBD |
-| imzhuli/MiniPP\_R | [imzhuli-MiniPP\_R.zip](imzhuli-MiniPP_R.zip) | TBD |
-| imzhuli/PP2 | [imzhuli-PP2.zip](imzhuli-PP2.zip) | TBD |
-| imzhuli/PP3 | [imzhuli-PP3.zip](imzhuli-PP3.zip) | TBD |
-| imzhuli/try\_auto\_deploy | [imzhuli-try\_auto\_deploy.zip](imzhuli-try_auto_deploy.zip) | TBD |
+| Name | Archive |
+| :---- | :---- |
+| imzhuli/APSolo | [imzhuli-APSolo.zip](imzhuli-APSolo.zip) |
+| imzhuli/CoreX | [imzhuli-CoreX.zip](imzhuli-CoreX.zip) |
+| imzhuli/MiniPP\_R | [imzhuli-MiniPP\_R.zip](imzhuli-MiniPP_R.zip) |
+| imzhuli/PP2 | [imzhuli-PP2.zip](imzhuli-PP2.zip) |
+| imzhuli/PP3 | [imzhuli-PP3.zip](imzhuli-PP3.zip) |
+| imzhuli/try\_auto\_deploy | [imzhuli-try\_auto\_deploy.zip](imzhuli-try_auto_deploy.zip) |
 
 ## Indicators of Compromise and Observables
 
